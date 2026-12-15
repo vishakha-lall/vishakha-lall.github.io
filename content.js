@@ -38,7 +38,7 @@ const NEWS = [
 const PUBLICATIONS = [
   {
     title: "Computer Vision Based Early Detection of Container Loss at Sea",
-    badge: "Poster prize",   // optional, leave "" for none
+    badge: "Poster Prize",   // optional, leave "" for none
     authors: "Vishakha Lall, Stanley S Pinto, Chu Xing Peng, Wu Kaiwen",
     venue: "SMRCxMTEC/ICMASS 2026",
     links: [["Conference Proceedings", "https://iopscience.iop.org/article/10.1088/1742-6596/3299/1/012012/meta"], ["Poster", "https://drive.google.com/file/d/1UzgF8nsMJZMUHh95EBgJldT2j133m0uo/view?usp=sharing"]],
@@ -78,7 +78,7 @@ const PUBLICATIONS = [
   },
   {
     title: "Contextual Biasing to Improve Domain-specific Custom Vocabulary Audio Transcription without Explicit Fine-Tuning of Whisper Model",
-    badge: "Poster prize",   // optional, leave "" for none
+    badge: "Poster Prize",   // optional, leave "" for none
     authors: "Vishakha Lall, [Yisi Liu](https://scholar.google.com/citations?user=IDel-IgAAAAJ&hl=en)",
     venue: "MLNLP 2024",
     links: [["Conference Proceedings", "https://ieeexplore.ieee.org/abstract/document/10800265"], ["arXiv", "https://arxiv.org/abs/2410.18363"], ["Slides", "https://docs.google.com/presentation/d/1I3WVqrSXLI73ki67SbzYKoxMt_tg5uB6/edit?usp=share_link&ouid=104956223717131251111&rtpof=true&sd=true"], ["Poster", "https://drive.google.com/file/d/1QGPgx0SRBaaYddlYBAdEvY_E3j4MHTRd/view?usp=share_link"]],
